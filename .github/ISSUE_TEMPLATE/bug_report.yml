@@ -105,20 +105,6 @@ body:
         ## Classification
 
   - type: dropdown
-    id: severity
-    attributes:
-      label: Severity
-      description: |
-        How severe is the issue?
-      options:
-        - Critical
-        - High
-        - Medium
-        - Low
-    validations:
-      required: true
-
-  - type: dropdown
     id: subsystem
     attributes:
       label: Affected Area ⚡
@@ -247,17 +233,6 @@ body:
     validations:
       accept: ".log"
 
-  - type: textarea
-    id: log_excerpt
-    attributes:
-      label: Relevant Log Excerpt ⚡
-      description: |
-        Paste the relevant log section if known.
-      render: shell
-      placeholder: |
-        [Render thread/WARN] ...
-        [Render thread/ERROR] ...
-
   - type: markdown
     attributes:
       value: |
@@ -297,7 +272,8 @@ body:
     attributes:
       label: JVM Arguments 🔧
       description: |
-        Leave empty if unknown.
+        Optional. Only provide if you know how to obtain them.
+        Leave blank if unsure.
       render: shell
       placeholder: |
         -Xmx8G

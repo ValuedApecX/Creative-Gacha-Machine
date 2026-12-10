@@ -175,13 +175,6 @@ body:
         gui.example_mod.menu.title
 
   - type: textarea
-    id: terminology_notes
-    attributes:
-      label: Terminology Notes 🔧
-      description: |
-        Explain terminology choices, style guides, or translation conventions if relevant.
-
-  - type: textarea
     id: additional_notes
     attributes:
       label: Additional Notes

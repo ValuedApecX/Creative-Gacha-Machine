@@ -235,14 +235,6 @@ body:
     validations:
       accept: ".png,.jpg,.jpeg,.gif,.svg,.webp"
 
-  - type: textarea
-    id: crash_excerpt
-    attributes:
-      label: Relevant Crash Excerpt ⚡
-      description: |
-        Paste the relevant section if known.
-      render: shell
-
   - type: markdown
     attributes:
       value: |
