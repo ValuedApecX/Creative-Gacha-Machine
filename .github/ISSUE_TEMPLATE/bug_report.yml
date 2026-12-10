@@ -327,4 +327,4 @@ body:
           required: true
 
         - label: I attached relevant logs, screenshots, or other evidence when available.
-          required: tr
+          required: true
